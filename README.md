@@ -129,3 +129,23 @@ You may use AI to *ask questions* if you are stuck or need clarification. Howeve
 ## Evaluation
 Assignments will be evaluated on completeness and clarity. Work must run without errors, be written to a professional standard (clean, readable code), and include all required answers and reflection.  
 
+## Feedback 
+
+This is excellent: 
+>  it does not seem reasonable because it would take the average American 769 years to achieve
+>
+
+Anyone can say "10M is unreasonable", but it's useful to contextualize numbers like this. 
+
+On the high mileage calculation, you're giving the make/model with the highest _number_ of high-mileage vehicles. This is the F150, which makes sense because it's far and away the most prevalant car in the data set. I'm asking for the highest _proportion_. 
+
+I ended up with a different answer for highest price per mile, but we must have just had different filtering on it. 
+
+I'm not sure what this line is supposed to be doing: `ford_150s['time_posted'] = pd.to_datetime(ford_150s.get('time_posted'), errors='coerce')`. You've already got `time_posted` in the data set. I see that this gets mentioned in your reflection. It might be worthwhile to figure out where it went missing, since it's in the original data set and your ford_150s is a subset of that. 
+
+You end up getting correct results throughout, however. 
+
+Sorry if the exercise/assignment thing was confusing. Generally speaking, if it's marked "exercise" then it comes with solutions and it's for your own edification. If it's marked "assignment" then it counts toward contracts. 
+
+Given the timing, I don't think it's worth doing a revision just to correct the high mileage calculation. If you'd like to revise and resubmit, feel free, but I'll mark this complete so you can roll on to Assignment 2. 
+
